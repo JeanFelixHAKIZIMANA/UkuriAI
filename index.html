@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UkuriAI coming soon</title>
+<meta name="claude:search" content="Coming soon page for UkuriAI, an independent service that tests AI in African languages with native speakers, starting with Kinyarwanda. Visitors can leave their name and email to register interest before launch. Dark green page with a red, white and black geometric diamond pattern. Also called a landing page, waitlist or pre-launch page.">
+<meta name="description" content="UkuriAI tests whether AI really works in African languages, starting with Kinyarwanda. Register your interest before we launch.">
+<meta property="og:title" content="UkuriAI: the truth about African-language AI">
+<meta property="og:description" content="Independent testing by native speakers, starting with Kinyarwanda. Coming soon.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314231e'/%3E%3Cpath d='M16 2 30 16 16 30 2 16Z' fill='%23c4441f'/%3E%3Cpath d='M16 9 23 16 16 23 9 16Z' fill='%23f2f5f1'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Public+Sans:wght@400;600&display=swap">
+<style>
+:root{color-scheme:dark;--ink:#14231e;--deep:#0c1713;--paper:#f2f5f1;--pale:#c9d6ce;--clay:#c4441f;--line:#7d9487}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--ink);color:var(--paper);font:17px/1.55 "Public Sans",Arial,sans-serif}
+h1,h2,.brand{font-family:"Bricolage Grotesque",Arial,sans-serif;font-weight:700;line-height:1.05;margin:0}
+p{margin:0}
+.page{min-height:100vh;min-height:100svh;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+main{padding:clamp(24px,4vw,56px) clamp(20px,5vw,88px);display:flex;flex-direction:column;justify-content:space-between;gap:36px}
+.brand{font-size:24px}
+.art{overflow:hidden;background:var(--deep);position:relative}
+.art svg{position:absolute;inset:0;width:100%;height:calc(100% + 240px);animation:drift 48s linear infinite}
+@keyframes drift{to{transform:translateY(-240px)}}
+@media(max-width:820px){.page{grid-template-columns:minmax(0,1fr);grid-template-rows:200px auto}.art{order:-1}}
+@media(prefers-reduced-motion:reduce){.art svg{animation:none}}
+</style>
+</head>
+<body>
+<div class="page">
+<main>
+<p class="brand">UkuriAI</p>
+<style>
+h1{font-size:clamp(46px,7vw,92px)}
+.intro{display:grid;gap:20px;max-width:34em}
+.intro b{font-weight:600}
+.lead{font-size:20px;line-height:1.5}
+</style>
+<div class="intro">
+<h1>Coming soon...</h1>
+<p class="lead">AI says it speaks African languages. We’ll show you if it really does. Native speakers test it, starting with Kinyarwanda.</p>
+<p><i>Ukuri</i> means “truth” in Kinyarwanda.</p>
+</div>
+<style>
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:640px}
+h2{font-size:28px;grid-column:1/-1}
+label{display:grid;gap:6px;font-weight:600;font-size:15px;align-content:start}
+label small{font-weight:400;font-size:14px;color:var(--pale)}
+.wide{grid-column:1/-1}
+input,select,textarea{font:400 16px/1.4 "Public Sans",Arial,sans-serif;color:var(--paper);background:var(--deep);border:1px solid var(--line);border-radius:4px;padding:11px 12px;min-height:46px;width:100%}
+textarea{min-height:80px;resize:vertical}
+button{font:600 17px "Public Sans",Arial,sans-serif;min-height:50px;padding:0 26px;border:0;border-radius:4px;background:var(--paper);color:var(--ink);cursor:pointer;justify-self:start}
+button:hover{background:#fff}button:disabled{opacity:.6;cursor:wait}
+:focus-visible{outline:3px solid #ff9a70;outline-offset:2px}
+.note{font-size:14px;color:var(--pale)}
+#status{font-weight:600}#status:empty{display:none}
+.trap{position:absolute;left:-9999px}
+#thanks{max-width:34em;display:grid;gap:12px}
+[hidden]{display:none!important}
+@media(max-width:520px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div>
+<form id="interest">
+<h2>Hear from us first</h2>
+<label for="name">Name<input id="name" name="name" autocomplete="name" maxlength="120" required></label>
+<label for="email">Email<input id="email" name="email" type="email" autocomplete="email" maxlength="254" required></label>
+<label for="role" class="wide">I’m interested as
+<select id="role" name="role" required>
+<option value="">Choose one</option>
+<option value="ai_company">An AI company or lab</option>
+<option value="organisation">A bank, telco, health or public service using AI</option>
+<option value="evaluator">A native speaker who wants to test AI</option>
+<option value="researcher">A researcher or student</option>
+<option value="investor">An investor or partner</option>
+<option value="other">Something else</option>
+</select></label>
+<label for="message" class="wide"><span>What should we test first? <small>Optional</small></span><textarea id="message" name="message" maxlength="1000"></textarea></label>
+<label class="trap" aria-hidden="true">Leave this empty<input id="company_url" name="company_url" tabindex="-1" autocomplete="off"></label>
+<button id="send">Register interest</button>
+<p class="note wide">We’ll only use your details to contact you about UkuriAI. To be removed from the list, just email us back and ask.</p>
+<p id="status" class="wide" role="alert"></p>
+</form>
+<div id="thanks" tabindex="-1" hidden>
+<h2>Murakoze! You’re on the list.</h2>
+<p>We’ll write to you when UkuriAI is ready to launch.</p>
+</div>
+</div>
+</main>
+<div class="art" aria-hidden="true">
+<svg><defs><pattern id="imigongo" width="240" height="240" patternUnits="userSpaceOnUse">
+<rect width="240" height="240" fill="#0c1713"/>
+<g id="d"><path d="M120 0 240 120 120 240 0 120Z" fill="#c4441f"/><path d="M120 0 240 120 120 240Z" fill="#a83716"/><path d="M120 24 216 120 120 216 24 120Z" fill="#0c1713"/><path d="M120 44 196 120 120 196 44 120Z" fill="#f2f5f1"/><path d="M120 44 196 120 120 196Z" fill="#d5dfd8"/><path d="M120 68 172 120 120 172 68 120Z" fill="#0c1713"/><path d="M120 88 152 120 120 152 88 120Z" fill="#c4441f"/></g>
+<path d="M0 0h84L0 84ZM240 0v84L156 0ZM0 240v-84l84 84ZM240 240h-84l84-84Z" fill="#f2f5f1"/>
+<path d="M0 0h56L0 56ZM240 0v56L184 0ZM0 240v-56l56 56ZM240 240h-56l56-56Z" fill="#0c1713"/>
+<path d="M0 0h30L0 30ZM240 0v30L210 0ZM0 240v-30l30 30ZM240 240h-30l30-30Z" fill="#c4441f"/>
+</pattern></defs><rect width="100%" height="100%" fill="url(#imigongo)"/></svg>
+</div>
+</div>
+<script>
+{
+// Fill these two in from Supabase (open the project, then click Connect). Use the publishable key only, never the secret key.
+const SUPABASE_URL = "";
+const SUPABASE_KEY = "";
+
+const $ = id => document.getElementById(id), form = $("interest"), status = $("status"), send = $("send");
+form.addEventListener("submit", async e => {
+  e.preventDefault();
+  status.textContent = "";
+  const row = {name: $("name").value.trim(), email: $("email").value.trim().toLowerCase(), role: $("role").value, message: $("message").value.trim() || null};
+  if (!row.name) { status.textContent = "Please add your name."; $("name").focus(); return; }
+  if (!SUPABASE_URL || !SUPABASE_KEY) { status.textContent = "Sign-ups aren’t open yet, so nothing was sent. Please try again soon."; return; }
+  send.disabled = true; send.textContent = "Sending…";
+  try {
+    // shortcut: a hidden field is the only bot check; add a CAPTCHA if spam arrives.
+    if (!$("company_url").value) {
+      const r = await fetch(SUPABASE_URL + "/rest/v1/interest", {method: "POST", signal: AbortSignal.timeout(15000),
+        headers: {apikey: SUPABASE_KEY, "Content-Type": "application/json", Prefer: "return=minimal"}, body: JSON.stringify(row)});
+      // 409 means this email is already on the list: same thank-you, so nobody can probe who signed up.
+      if (!r.ok && r.status !== 409) throw new Error(r.status);
+    }
+    form.reset(); form.hidden = true; $("thanks").hidden = false; $("thanks").focus();
+  } catch {
+    status.textContent = "That didn’t go through. Check your connection and try again.";
+  }
+  send.disabled = false; send.textContent = "Register interest";
+});
+}
+</script>
+</body>
+</html>
